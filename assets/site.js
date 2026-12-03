@@ -15,9 +15,9 @@
     const klass = "btn btn-primary " + esc(cls || "");
     if (p.published === false) {
       // Permalinks are kept in products.js but must not be presented as a
-      // checkout link while the listing is unpublished (CRA gates closed).
+      // checkout link while the listing is unpublished.
       return '<span class="' + klass + ' is-disabled" ' +
-        'title="Listing unpublished — pending CRA gates">Unavailable — pending republish</span>' +
+        'title="Listing unpublished">Unavailable — pending republish</span>' +
         '<span class="not-configured">Checkout opens when the listing is republished</span>';
     }
     return '<a class="' + klass + '" href="' + esc(p.buyUrl) + '" rel="noopener">Buy now →</a>';
